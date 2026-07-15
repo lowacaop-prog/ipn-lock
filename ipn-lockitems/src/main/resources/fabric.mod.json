@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "ipn-lockitems",
+	"version": "${version}",
+	"name": "IPN-lockitems",
+	"description": "Prevents Inventory Profiles Next from sorting or moving configurable blacklisted items in containers.",
+	"authors": [
+		"ThirtyTwelve"
+	],
+	"license": "GPL-3.0",
+	"icon": "assets/ipn-lockitems/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"net.thirtytwelve.IPNLockitems"
+		]
+	},
+	"mixins": [
+		"ipn-lockitems.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"inventoryprofilesnext": "*"
+	}
+}
